@@ -1,0 +1,17 @@
+node_modules
+dist
+.netlify
+.env
+.env.local
+*.local
+.DS_Store
+
+# Ban sao luu cau hinh
+.env.bak-*
+
+# File PDF huong dan xuat ra de gui Zalo/in, khong dua len git
+huong-dan/*.pdf
+
+# Ảnh/audio gốc trung tâm gửi (đã chuyển vào public/)
+/Image/
+/Audio/

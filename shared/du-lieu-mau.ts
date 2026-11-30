@@ -1,0 +1,850 @@
+// TỰ ĐỘNG SINH RA bởi scripts/tao-template.mjs — không sửa tay.
+// Dùng làm dữ liệu chạy thử khi chưa nối Google Sheet, hoặc khi NGUON_DU_LIEU=mau.
+export default {
+  "ketQua": [
+    {
+      "ma_hoc_sinh": "IG-PTERPW",
+      "ho_ten": "Nguyễn Minh Anh",
+      "giao_vien": "Nguyễn Thu Trang",
+      "lop": "Lớp 6",
+      "ngay_cham": "01/10/2026",
+      "diem_listening": "4",
+      "diem_reading": "3",
+      "diem_writing": "2",
+      "diem_speaking": "3",
+      "lop_xep": "",
+      "option_listening": "Option 3",
+      "option_reading": "Option 1",
+      "option_writing": "Option 1",
+      "option_speaking": "Option 1",
+      "mo_ta_rieng_speaking": "Con phát âm rõ các âm đầu nhưng hay nuốt âm cuối /s/, /t/. Khi được khen con nói to và tự tin hơn hẳn.",
+      "pct_co_ban": "100%",
+      "pct_nang_cao": "10%",
+      "nhan_xet_lo_trinh": "Trung tâm gợi ý con bắt đầu từ lớp nền tảng, củng cố phát âm và từ vựng cốt lõi trong 8 tuần đầu, sau đó tăng dần tỷ trọng luyện nói."
+    },
+    {
+      "ma_hoc_sinh": "IG-QEKZEW",
+      "ho_ten": "Trần Gia Bảo",
+      "giao_vien": "Trần Hoàng Mai",
+      "lop": "Lớp 7",
+      "ngay_cham": "04/10/2026",
+      "diem_listening": "8",
+      "diem_reading": "7",
+      "diem_writing": "5",
+      "diem_speaking": "6",
+      "lop_xep": "",
+      "option_listening": "Option 3",
+      "option_reading": "Option 1",
+      "option_writing": "Option 1",
+      "option_speaking": "",
+      "mo_ta_rieng_speaking": "Con có phản xạ tốt với câu hỏi Yes/No, cần luyện thêm câu hỏi Wh- để trả lời thành câu đầy đủ.",
+      "pct_co_ban": "100%",
+      "pct_nang_cao": "15%",
+      "nhan_xet_lo_trinh": "Lộ trình đề xuất: 2 buổi/tuần, ưu tiên mở rộng vốn từ theo chủ đề và luyện phản xạ giao tiếp."
+    },
+    {
+      "ma_hoc_sinh": "IG-6KW9NY",
+      "ho_ten": "Lê Khánh Chi",
+      "giao_vien": "Lê Ngọc Ánh",
+      "lop": "Lớp 8",
+      "ngay_cham": "07/10/2026",
+      "diem_listening": "7",
+      "diem_reading": "6",
+      "diem_writing": "6",
+      "diem_speaking": "7",
+      "lop_xep": "",
+      "option_listening": "Option 2",
+      "option_reading": "Option 2",
+      "option_writing": "",
+      "option_speaking": "Option 3",
+      "mo_ta_rieng_speaking": "Con còn ngại nói trước lớp nhưng khi nói riêng với cô thì diễn đạt khá trôi chảy.",
+      "pct_co_ban": "100%",
+      "pct_nang_cao": "20%",
+      "nhan_xet_lo_trinh": "Con phù hợp lộ trình tăng tốc: học song song kiến thức cơ bản và mở rộng chủ đề nâng cao để chuẩn bị cho các kỳ thi trong năm học."
+    },
+    {
+      "ma_hoc_sinh": "IG-EXC6ZN",
+      "ho_ten": "Phạm Đức Duy",
+      "giao_vien": "Phạm Hải Yến",
+      "lop": "Lớp 9",
+      "ngay_cham": "10/10/2026",
+      "diem_listening": "12",
+      "diem_reading": "11",
+      "diem_writing": "5",
+      "diem_speaking": "9",
+      "lop_xep": "",
+      "option_listening": "Option 3",
+      "option_reading": "Option 3",
+      "option_writing": "Option 3",
+      "option_speaking": "Option 1",
+      "mo_ta_rieng_speaking": "Con dùng được nhiều từ vựng chủ đề gia đình và trường học, ngữ điệu còn đều, chưa nhấn câu.",
+      "pct_co_ban": "100%",
+      "pct_nang_cao": "25%",
+      "nhan_xet_lo_trinh": "Trung tâm đề xuất con học nhóm nhỏ 1 kèm 3 để vừa có bạn tương tác, vừa được cô theo sát kỹ năng nói."
+    },
+    {
+      "ma_hoc_sinh": "IG-PZ8D86",
+      "ho_ten": "Hoàng Thuỳ Dương",
+      "giao_vien": "Đỗ Thanh Huyền",
+      "lop": "Lớp 7",
+      "ngay_cham": "13/10/2026",
+      "diem_listening": "14",
+      "diem_reading": "13",
+      "diem_writing": "8",
+      "diem_speaking": "17",
+      "lop_xep": "iGLOBAL 2",
+      "option_listening": "Option 2",
+      "option_reading": "Option 1",
+      "option_writing": "Option 1",
+      "option_speaking": "Option 3",
+      "mo_ta_rieng_speaking": "Con chủ động hỏi lại khi chưa hiểu câu hỏi — thói quen rất tốt cần phát huy.",
+      "pct_co_ban": "100%",
+      "pct_nang_cao": "10%",
+      "nhan_xet_lo_trinh": "Trung tâm gợi ý con bắt đầu từ lớp nền tảng, củng cố phát âm và từ vựng cốt lõi trong 8 tuần đầu, sau đó tăng dần tỷ trọng luyện nói."
+    },
+    {
+      "ma_hoc_sinh": "IG-3R4UDQ",
+      "ho_ten": "Vũ Nhật Hạ",
+      "giao_vien": "Hoàng Minh Châu",
+      "lop": "Lớp 6",
+      "ngay_cham": "16/10/2026",
+      "diem_listening": "18",
+      "diem_reading": "11",
+      "diem_writing": "10",
+      "diem_speaking": "20",
+      "lop_xep": "",
+      "option_listening": "Option 3",
+      "option_reading": "Option 3",
+      "option_writing": "",
+      "option_speaking": "Option 2",
+      "mo_ta_rieng_speaking": "Con hay chen tiếng Việt khi thiếu từ. Cô khuyến khích con diễn đạt vòng bằng từ đã biết.",
+      "pct_co_ban": "100%",
+      "pct_nang_cao": "15%",
+      "nhan_xet_lo_trinh": "Lộ trình đề xuất: 2 buổi/tuần, ưu tiên mở rộng vốn từ theo chủ đề và luyện phản xạ giao tiếp."
+    },
+    {
+      "ma_hoc_sinh": "IG-WN9P55",
+      "ho_ten": "Đặng Quang Huy",
+      "giao_vien": "Nguyễn Thu Trang",
+      "lop": "Lớp 7",
+      "ngay_cham": "19/10/2026",
+      "diem_listening": "19",
+      "diem_reading": "14",
+      "diem_writing": "9",
+      "diem_speaking": "20",
+      "lop_xep": "",
+      "option_listening": "Option 3",
+      "option_reading": "",
+      "option_writing": "Option 2",
+      "option_speaking": "Option 1",
+      "mo_ta_rieng_speaking": "Con phát âm rõ các âm đầu nhưng hay nuốt âm cuối /s/, /t/. Khi được khen con nói to và tự tin hơn hẳn.",
+      "pct_co_ban": "100%",
+      "pct_nang_cao": "20%",
+      "nhan_xet_lo_trinh": "Con phù hợp lộ trình tăng tốc: học song song kiến thức cơ bản và mở rộng chủ đề nâng cao để chuẩn bị cho các kỳ thi trong năm học."
+    },
+    {
+      "ma_hoc_sinh": "IG-M3H9UZ",
+      "ho_ten": "Bùi Thảo Linh",
+      "giao_vien": "Trần Hoàng Mai",
+      "lop": "Lớp 8",
+      "ngay_cham": "22/10/2026",
+      "diem_listening": "7",
+      "diem_reading": "2",
+      "diem_writing": "2",
+      "diem_speaking": "7",
+      "lop_xep": "",
+      "option_listening": "Option 2",
+      "option_reading": "",
+      "option_writing": "Option 3",
+      "option_speaking": "Option 2",
+      "mo_ta_rieng_speaking": "Con có phản xạ tốt với câu hỏi Yes/No, cần luyện thêm câu hỏi Wh- để trả lời thành câu đầy đủ.",
+      "pct_co_ban": "100%",
+      "pct_nang_cao": "25%",
+      "nhan_xet_lo_trinh": "Trung tâm đề xuất con học nhóm nhỏ 1 kèm 3 để vừa có bạn tương tác, vừa được cô theo sát kỹ năng nói."
+    },
+    {
+      "ma_hoc_sinh": "IG-NXFEDQ",
+      "ho_ten": "Đỗ Bảo Long",
+      "giao_vien": "Lê Ngọc Ánh",
+      "lop": "Lớp 9",
+      "ngay_cham": "25/10/2026",
+      "diem_listening": "11",
+      "diem_reading": "7",
+      "diem_writing": "5",
+      "diem_speaking": "13",
+      "lop_xep": "",
+      "option_listening": "",
+      "option_reading": "Option 1",
+      "option_writing": "Option 2",
+      "option_speaking": "Option 1",
+      "mo_ta_rieng_speaking": "Con còn ngại nói trước lớp nhưng khi nói riêng với cô thì diễn đạt khá trôi chảy.",
+      "pct_co_ban": "100%",
+      "pct_nang_cao": "10%",
+      "nhan_xet_lo_trinh": "Trung tâm gợi ý con bắt đầu từ lớp nền tảng, củng cố phát âm và từ vựng cốt lõi trong 8 tuần đầu, sau đó tăng dần tỷ trọng luyện nói."
+    },
+    {
+      "ma_hoc_sinh": "IG-EVA3EJ",
+      "ho_ten": "Ngô Phương Mai",
+      "giao_vien": "Phạm Hải Yến",
+      "lop": "Lớp 7",
+      "ngay_cham": "28/10/2026",
+      "diem_listening": "15",
+      "diem_reading": "11",
+      "diem_writing": "6",
+      "diem_speaking": "16",
+      "lop_xep": "",
+      "option_listening": "Option 2",
+      "option_reading": "",
+      "option_writing": "Option 3",
+      "option_speaking": "Option 2",
+      "mo_ta_rieng_speaking": "Con dùng được nhiều từ vựng chủ đề gia đình và trường học, ngữ điệu còn đều, chưa nhấn câu.",
+      "pct_co_ban": "100%",
+      "pct_nang_cao": "15%",
+      "nhan_xet_lo_trinh": "Lộ trình đề xuất: 2 buổi/tuần, ưu tiên mở rộng vốn từ theo chủ đề và luyện phản xạ giao tiếp."
+    },
+    {
+      "ma_hoc_sinh": "IG-DW7TWY",
+      "ho_ten": "Dương Tuấn Kiệt",
+      "giao_vien": "Đỗ Thanh Huyền",
+      "lop": "Lớp 6",
+      "ngay_cham": "03/11/2026",
+      "diem_listening": "13",
+      "diem_reading": "10",
+      "diem_writing": "8",
+      "diem_speaking": "13",
+      "lop_xep": "",
+      "option_listening": "Option 3",
+      "option_reading": "",
+      "option_writing": "Option 3",
+      "option_speaking": "Option 1",
+      "mo_ta_rieng_speaking": "Con chủ động hỏi lại khi chưa hiểu câu hỏi — thói quen rất tốt cần phát huy.",
+      "pct_co_ban": "100%",
+      "pct_nang_cao": "20%",
+      "nhan_xet_lo_trinh": "Con phù hợp lộ trình tăng tốc: học song song kiến thức cơ bản và mở rộng chủ đề nâng cao để chuẩn bị cho các kỳ thi trong năm học."
+    },
+    {
+      "ma_hoc_sinh": "IG-PMCM9T",
+      "ho_ten": "Lý Ngọc Diệp",
+      "giao_vien": "Hoàng Minh Châu",
+      "lop": "Lớp 7",
+      "ngay_cham": "06/11/2026",
+      "diem_listening": "18",
+      "diem_reading": "11",
+      "diem_writing": "9",
+      "diem_speaking": "16",
+      "lop_xep": "",
+      "option_listening": "Option 2",
+      "option_reading": "",
+      "option_writing": "Option 1",
+      "option_speaking": "Option 2",
+      "mo_ta_rieng_speaking": "Con hay chen tiếng Việt khi thiếu từ. Cô khuyến khích con diễn đạt vòng bằng từ đã biết.",
+      "pct_co_ban": "100%",
+      "pct_nang_cao": "25%",
+      "nhan_xet_lo_trinh": "Trung tâm đề xuất con học nhóm nhỏ 1 kèm 3 để vừa có bạn tương tác, vừa được cô theo sát kỹ năng nói."
+    },
+    {
+      "ma_hoc_sinh": "IG-DJQNFQ",
+      "ho_ten": "Trịnh Hoàng Nam",
+      "giao_vien": "Nguyễn Thu Trang",
+      "lop": "Lớp 8",
+      "ngay_cham": "09/11/2026",
+      "diem_listening": "9",
+      "diem_reading": "8",
+      "diem_writing": "3",
+      "diem_speaking": "6",
+      "lop_xep": "",
+      "option_listening": "",
+      "option_reading": "Option 1",
+      "option_writing": "",
+      "option_speaking": "Option 1",
+      "mo_ta_rieng_speaking": "Con phát âm rõ các âm đầu nhưng hay nuốt âm cuối /s/, /t/. Khi được khen con nói to và tự tin hơn hẳn.",
+      "pct_co_ban": "100%",
+      "pct_nang_cao": "10%",
+      "nhan_xet_lo_trinh": "Trung tâm gợi ý con bắt đầu từ lớp nền tảng, củng cố phát âm và từ vựng cốt lõi trong 8 tuần đầu, sau đó tăng dần tỷ trọng luyện nói."
+    },
+    {
+      "ma_hoc_sinh": "IG-ZKEAD4",
+      "ho_ten": "Cao Bảo Ngân",
+      "giao_vien": "Trần Hoàng Mai",
+      "lop": "Lớp 9",
+      "ngay_cham": "12/11/2026",
+      "diem_listening": "10",
+      "diem_reading": "9",
+      "diem_writing": "5",
+      "diem_speaking": "14",
+      "lop_xep": "",
+      "option_listening": "Option 1",
+      "option_reading": "Option 2",
+      "option_writing": "Option 3",
+      "option_speaking": "Option 2",
+      "mo_ta_rieng_speaking": "Con có phản xạ tốt với câu hỏi Yes/No, cần luyện thêm câu hỏi Wh- để trả lời thành câu đầy đủ.",
+      "pct_co_ban": "100%",
+      "pct_nang_cao": "15%",
+      "nhan_xet_lo_trinh": "Lộ trình đề xuất: 2 buổi/tuần, ưu tiên mở rộng vốn từ theo chủ đề và luyện phản xạ giao tiếp."
+    },
+    {
+      "ma_hoc_sinh": "IG-NEEUCR",
+      "ho_ten": "Đinh Gia Hân",
+      "giao_vien": "Lê Ngọc Ánh",
+      "lop": "Lớp 7",
+      "ngay_cham": "15/11/2026",
+      "diem_listening": "4",
+      "diem_reading": "2",
+      "diem_writing": "3",
+      "diem_speaking": "8",
+      "lop_xep": "",
+      "option_listening": "Option 2",
+      "option_reading": "Option 3",
+      "option_writing": "Option 2",
+      "option_speaking": "Option 1",
+      "mo_ta_rieng_speaking": "Con còn ngại nói trước lớp nhưng khi nói riêng với cô thì diễn đạt khá trôi chảy.",
+      "pct_co_ban": "100%",
+      "pct_nang_cao": "20%",
+      "nhan_xet_lo_trinh": "Con phù hợp lộ trình tăng tốc: học song song kiến thức cơ bản và mở rộng chủ đề nâng cao để chuẩn bị cho các kỳ thi trong năm học."
+    },
+    {
+      "ma_hoc_sinh": "IG-MYVUF8",
+      "ho_ten": "Phan Minh Khôi",
+      "giao_vien": "Phạm Hải Yến",
+      "lop": "Lớp 6",
+      "ngay_cham": "18/11/2026",
+      "diem_listening": "14",
+      "diem_reading": "13",
+      "diem_writing": "7",
+      "diem_speaking": "15",
+      "lop_xep": "",
+      "option_listening": "",
+      "option_reading": "Option 1",
+      "option_writing": "Option 3",
+      "option_speaking": "Option 2",
+      "mo_ta_rieng_speaking": "Con dùng được nhiều từ vựng chủ đề gia đình và trường học, ngữ điệu còn đều, chưa nhấn câu.",
+      "pct_co_ban": "100%",
+      "pct_nang_cao": "25%",
+      "nhan_xet_lo_trinh": "Trung tâm đề xuất con học nhóm nhỏ 1 kèm 3 để vừa có bạn tương tác, vừa được cô theo sát kỹ năng nói."
+    },
+    {
+      "ma_hoc_sinh": "IG-NYF5UU",
+      "ho_ten": "Võ Hà My",
+      "giao_vien": "Đỗ Thanh Huyền",
+      "lop": "Lớp 7",
+      "ngay_cham": "21/11/2026",
+      "diem_listening": "13",
+      "diem_reading": "8",
+      "diem_writing": "7",
+      "diem_speaking": "11",
+      "lop_xep": "",
+      "option_listening": "Option 1",
+      "option_reading": "Option 3",
+      "option_writing": "Option 2",
+      "option_speaking": "Option 1",
+      "mo_ta_rieng_speaking": "Con chủ động hỏi lại khi chưa hiểu câu hỏi — thói quen rất tốt cần phát huy.",
+      "pct_co_ban": "100%",
+      "pct_nang_cao": "10%",
+      "nhan_xet_lo_trinh": "Trung tâm gợi ý con bắt đầu từ lớp nền tảng, củng cố phát âm và từ vựng cốt lõi trong 8 tuần đầu, sau đó tăng dần tỷ trọng luyện nói."
+    },
+    {
+      "ma_hoc_sinh": "IG-TWQH9Y",
+      "ho_ten": "Tạ Đăng Khoa",
+      "giao_vien": "Hoàng Minh Châu",
+      "lop": "Lớp 8",
+      "ngay_cham": "24/11/2026",
+      "diem_listening": "6",
+      "diem_reading": "6",
+      "diem_writing": "5",
+      "diem_speaking": "6",
+      "lop_xep": "",
+      "option_listening": "Option 3",
+      "option_reading": "Option 2",
+      "option_writing": "Option 1",
+      "option_speaking": "Option 1",
+      "mo_ta_rieng_speaking": "Con hay chen tiếng Việt khi thiếu từ. Cô khuyến khích con diễn đạt vòng bằng từ đã biết.",
+      "pct_co_ban": "100%",
+      "pct_nang_cao": "15%",
+      "nhan_xet_lo_trinh": "Lộ trình đề xuất: 2 buổi/tuần, ưu tiên mở rộng vốn từ theo chủ đề và luyện phản xạ giao tiếp."
+    },
+    {
+      "ma_hoc_sinh": "IG-JFY9A9",
+      "ho_ten": "Lương Thanh Trúc",
+      "giao_vien": "Nguyễn Thu Trang",
+      "lop": "Lớp 9",
+      "ngay_cham": "27/11/2026",
+      "diem_listening": "13",
+      "diem_reading": "10",
+      "diem_writing": "7",
+      "diem_speaking": "13",
+      "lop_xep": "",
+      "option_listening": "Option 2",
+      "option_reading": "",
+      "option_writing": "Option 2",
+      "option_speaking": "Option 2",
+      "mo_ta_rieng_speaking": "Con phát âm rõ các âm đầu nhưng hay nuốt âm cuối /s/, /t/. Khi được khen con nói to và tự tin hơn hẳn.",
+      "pct_co_ban": "100%",
+      "pct_nang_cao": "20%",
+      "nhan_xet_lo_trinh": "Con phù hợp lộ trình tăng tốc: học song song kiến thức cơ bản và mở rộng chủ đề nâng cao để chuẩn bị cho các kỳ thi trong năm học."
+    },
+    {
+      "ma_hoc_sinh": "IG-JWBCSE",
+      "ho_ten": "Chu Nhật Minh",
+      "giao_vien": "Trần Hoàng Mai",
+      "lop": "Lớp 7",
+      "ngay_cham": "02/11/2026",
+      "diem_listening": "18",
+      "diem_reading": "14",
+      "diem_writing": "8",
+      "diem_speaking": "17",
+      "lop_xep": "",
+      "option_listening": "Option 2",
+      "option_reading": "Option 1",
+      "option_writing": "Option 3",
+      "option_speaking": "Option 2",
+      "mo_ta_rieng_speaking": "Con có phản xạ tốt với câu hỏi Yes/No, cần luyện thêm câu hỏi Wh- để trả lời thành câu đầy đủ.",
+      "pct_co_ban": "100%",
+      "pct_nang_cao": "25%",
+      "nhan_xet_lo_trinh": "Trung tâm đề xuất con học nhóm nhỏ 1 kèm 3 để vừa có bạn tương tác, vừa được cô theo sát kỹ năng nói."
+    }
+  ],
+  "moTa": [
+    {
+      "ky_nang": "Listening",
+      "khoang": "0–5",
+      "diem_tu": "0",
+      "option": "Option 1",
+      "mo_ta": "Lắng nghe và nắm bắt được các thông tin nền tảng (như thời gian, môn học, trang phục) qua các cuộc trao đổi ngắn được nói với tốc độ chậm rãi.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Listening",
+      "khoang": "0–5",
+      "diem_tu": "0",
+      "option": "Option 2",
+      "mo_ta": "Tiếp thu được các dữ liệu cơ bản (giờ giấc, môn học, quần áo) khi nghe những bài hội thoại ngắn có tốc độ nói chậm.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Listening",
+      "khoang": "0–5",
+      "diem_tu": "0",
+      "option": "Option 3",
+      "mo_ta": "Có thể nghe hiểu nội dung đơn giản về các chủ đề thiết thực (giờ giấc, môn học, trang phục) trong giao tiếp ngắn ở nhịp độ chậm.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Listening",
+      "khoang": "6–10",
+      "diem_tu": "6",
+      "option": "Option 1",
+      "mo_ta": "Nắm được nội dung các bài hội thoại ngắn ngay cả khi xuất hiện thông tin gây xao nhãng, đồng thời ghi chép lại được một số dữ liệu cụ thể (như con số, ngày tháng) từ bản thông báo.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Listening",
+      "khoang": "6–10",
+      "diem_tu": "6",
+      "option": "Option 2",
+      "mo_ta": "Đạt hiệu quả nghe hiểu trong đoạn hội thoại ngắn chứa yếu tố gây nhiễu và hoàn thành việc trích xuất một phần chi tiết (ngày tháng, con số) từ thông báo nghe được.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Listening",
+      "khoang": "6–10",
+      "diem_tu": "6",
+      "option": "Option 3",
+      "mo_ta": "Có khả năng xử lý thông tin hội thoại ngắn dù có yếu tố bẫy/gây nhiễu, bước đầu chép lại được các dữ liệu chi tiết như số lượng hay ngày tháng từ bài thông báo.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Listening",
+      "khoang": "11–15",
+      "diem_tu": "11",
+      "option": "Option 1",
+      "mo_ta": "Ghi chép chính xác các dữ liệu cụ thể (tên riêng, ngày tháng, thời gian, đồ dùng) từ thông báo ở tốc độ nói trung bình, đồng thời bắt đầu bắt kịp các cuộc thảo luận nhóm nhiều người.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Listening",
+      "khoang": "11–15",
+      "diem_tu": "11",
+      "option": "Option 2",
+      "mo_ta": "Ghi nhận đúng các chi tiết quan trọng (tên, giờ giấc, ngày tháng, vật dụng) từ đoạn thông báo nói tốc độ vừa phải và bước đầu nắm bắt được luồng trao đổi trong cuộc thảo luận đa bên.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Listening",
+      "khoang": "11–15",
+      "diem_tu": "11",
+      "option": "Option 3",
+      "mo_ta": "Có khả năng lưu lại chính xác thông tin chi tiết (tên riêng, thời gian, ngày tháng, vật dụng) khi nghe thông báo ở tốc độ vừa và khởi đầu việc theo dõi được hội thoại đa nhân vật.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Listening",
+      "khoang": "16–20",
+      "diem_tu": "16",
+      "option": "Option 1",
+      "mo_ta": "Theo kịp các cuộc thảo luận nhiều bên ở tốc độ nói tự nhiên, xác định rõ góc nhìn, lập luận của từng cá nhân cũng như chủ đề cốt lõi của cuộc trao đổi.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Listening",
+      "khoang": "16–20",
+      "diem_tu": "16",
+      "option": "Option 2",
+      "mo_ta": "Nắm bắt trọn vẹn nội dung trao đổi nhóm ở nhịp độ nói tự nhiên, phân biệt chuẩn xác quan điểm, lý do của từng người tham gia và ý chính toàn bài.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Listening",
+      "khoang": "16–20",
+      "diem_tu": "16",
+      "option": "Option 3",
+      "mo_ta": "Có khả năng lắng nghe và thấu hiểu cuộc trò chuyện đa người ở tốc độ thực tế, nhận diện tốt ý kiến, căn nguyên của từng đối tượng cùng thông điệp trung tâm.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Reading",
+      "khoang": "0–3",
+      "diem_tu": "0",
+      "option": "Option 1",
+      "mo_ta": "Đọc hiểu được các biển hiệu, thông báo cùng các tin nhắn ngắn thuộc các ngữ cảnh gần gũi đời thường.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Reading",
+      "khoang": "0–3",
+      "diem_tu": "0",
+      "option": "Option 2",
+      "mo_ta": "Nắm bắt chính xác ý nghĩa của biển báo, thông báo và tin nhắn ngắn xuất hiện trong môi trường thân thuộc.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Reading",
+      "khoang": "0–3",
+      "diem_tu": "0",
+      "option": "Option 3",
+      "mo_ta": "Có khả năng tiếp nhận và hiểu thông điệp từ biển báo, bản thông báo hay tin nhắn ngắn trong những ngữ cảnh quen thuộc.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Reading",
+      "khoang": "4–7",
+      "diem_tu": "4",
+      "option": "Option 1",
+      "mo_ta": "Nắm được nội dung các tin nhắn ngắn và bước đầu định vị/trích xuất được thông tin cần thiết trong bài đọc khoảng 150 từ.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Reading",
+      "khoang": "4–7",
+      "diem_tu": "4",
+      "option": "Option 2",
+      "mo_ta": "Đọc hiểu các đoạn tin nhắn ngắn, đồng thời bắt đầu khai thác thành công dữ liệu từ văn bản đọc có độ dài khoảng 150 từ.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Reading",
+      "khoang": "4–7",
+      "diem_tu": "4",
+      "option": "Option 3",
+      "mo_ta": "Có thể xử lý thông tin từ tin nhắn ngắn và khởi đầu kỹ năng tìm kiếm chi tiết trong các bài đọc tầm 150 từ.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Reading",
+      "khoang": "8–11",
+      "diem_tu": "8",
+      "option": "Option 1",
+      "mo_ta": "Đọc hiểu văn bản tự sự/kể chuyện dài khoảng 150 từ, xác định được nguyên do, phép so sánh cùng quan điểm/nhận xét của tác giả.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Reading",
+      "khoang": "8–11",
+      "diem_tu": "8",
+      "option": "Option 2",
+      "mo_ta": "Nắm trọn nội dung bài kể chuyện độ dài khoảng 150 từ, phân tích được lý do, sự so sánh và nhận định cá nhân từ người viết.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Reading",
+      "khoang": "8–11",
+      "diem_tu": "8",
+      "option": "Option 3",
+      "mo_ta": "Có khả năng làm chủ bài đọc dạng kể chuyện khoảng 150 từ, đồng thời nhận biết rõ các chi tiết lý giải, điểm so sánh và góc nhìn đánh giá của người viết.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Reading",
+      "khoang": "12–15",
+      "diem_tu": "12",
+      "option": "Option 1",
+      "mo_ta": "Đọc hiểu bài báo dung lượng 250–350 từ, bước đầu xác định được đại ý của từng đoạn văn và phân định rõ dữ liệu xuất hiện hoặc không xuất hiện trong bài.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Reading",
+      "khoang": "12–15",
+      "diem_tu": "12",
+      "option": "Option 2",
+      "mo_ta": "Nắm vững nội dung bài báo từ 250 đến 350 từ, chắt lọc đúng ý chính từng đoạn và phân biệt chuẩn xác thông tin có hay không có trong bài.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Reading",
+      "khoang": "12–15",
+      "diem_tu": "12",
+      "option": "Option 3",
+      "mo_ta": "Có khả năng xử lý bài đọc dạng báo chí dài 250–350 từ, khởi đầu việc tổng hợp ý chính theo từng đoạn và kiểm chứng tính có/không của thông tin trong văn bản.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Writing",
+      "khoang": "0–3",
+      "diem_tu": "0",
+      "option": "Option 1",
+      "mo_ta": "Chia chính xác một số dạng động từ hoặc hình thức so sánh cơ bản trong câu, tuy nhiên bài email chưa hoàn chỉnh hoặc mới dừng lại ở vài câu đơn lẻ, thiếu tính liên kết.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Writing",
+      "khoang": "0–3",
+      "diem_tu": "0",
+      "option": "Option 2",
+      "mo_ta": "Sử dụng đúng một số cấu trúc chia động từ và so sánh đơn giản, nhưng bài email chưa được hoàn thiện đầy đủ hoặc chỉ gồm một số câu rời rạc.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Writing",
+      "khoang": "0–3",
+      "diem_tu": "0",
+      "option": "Option 3",
+      "mo_ta": "Có khả năng biến đổi đúng dạng động từ hoặc các mẫu so sánh nền tảng trong câu, song bài email chưa dứt điểm hoặc chỉ mới viết được vài câu đơn lẻ.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Writing",
+      "khoang": "4–6",
+      "diem_tu": "4",
+      "option": "Option 1",
+      "mo_ta": "Soạn thảo được bức email ngắn thể hiện một vài ý theo đúng đề bài, chủ yếu sử dụng các câu đơn và liên kết các ý tưởng bằng từ nối and / then.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Writing",
+      "khoang": "4–6",
+      "diem_tu": "4",
+      "option": "Option 2",
+      "mo_ta": "Hoàn thành thư điện tử ngắn đáp ứng được một số yêu cầu đề ra, vận dụng linh hoạt câu đơn cùng các từ liên kết cơ bản như and / then.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Writing",
+      "khoang": "4–6",
+      "diem_tu": "4",
+      "option": "Option 3",
+      "mo_ta": "Có khả năng viết email ngắn trình bày một vài ý tưởng theo yêu cầu, xây dựng bài viết dựa trên các câu đơn và nối ý đơn giản bằng and / then.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Writing",
+      "khoang": "7–8",
+      "diem_tu": "7",
+      "option": "Option 1",
+      "mo_ta": "Viết email đầy đủ các ý theo đề bài với phần mở đầu và kết thúc rõ ràng, vận dụng từ nối chỉ nguyên nhân hoặc đối lập, dù cách dùng từ và ngữ pháp còn mang tính an toàn.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Writing",
+      "khoang": "7–8",
+      "diem_tu": "7",
+      "option": "Option 2",
+      "mo_ta": "Tạo lập bài email hoàn chỉnh về nội dung, có đủ mở bài và kết bài, biết dùng từ nối thể hiện lý do hay sự tương phản, sử dụng văn phong và từ vựng trong phạm vi an toàn.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Writing",
+      "khoang": "7–8",
+      "diem_tu": "7",
+      "option": "Option 3",
+      "mo_ta": "Có khả năng trình bày thư điện tử đáp ứng trọn vẹn các yêu cầu, kết cấu rõ ràng với mở và kết bài, sử dụng từ liên kết chỉ đối lập/lý do nhưng chưa mạo hiểm với các cấu trúc ngôn ngữ phức tạp.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Writing",
+      "khoang": "9–10",
+      "diem_tu": "9",
+      "option": "Option 1",
+      "mo_ta": "Viết email đáp ứng đầy đủ và triển khai sâu từng ý tưởng, áp dụng chính xác các câu phức cùng nhiều thì khác nhau, các lỗi nhỏ phát sinh không làm ảnh hưởng tới thông điệp.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Writing",
+      "khoang": "9–10",
+      "diem_tu": "9",
+      "option": "Option 2",
+      "mo_ta": "Đạt hiệu quả diễn đạt cao trong email với các ý được mở rộng rõ ràng, vận dụng thành thạo câu phức và đa dạng thì ngữ pháp, lỗi sai không gây cản trở việc hiểu nghĩa.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Writing",
+      "khoang": "9–10",
+      "diem_tu": "9",
+      "option": "Option 3",
+      "mo_ta": "Có khả năng hoàn thiện email trọn vẹn, diễn giải chi tiết từng luận điểm, kết hợp nhuần nhuyễn các câu phức và thì ngữ pháp chuẩn xác với sai sót tối thiểu không ảnh hưởng tới nội dung.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Speaking",
+      "khoang": "0–8",
+      "diem_tu": "0",
+      "option": "Option 1",
+      "mo_ta": "Phản hồi các câu hỏi thông tin cá nhân bằng từ đơn lẻ hoặc cụm từ ngắn, chưa có khả năng duy trì lượt hội thoại kéo dài.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Speaking",
+      "khoang": "0–8",
+      "diem_tu": "0",
+      "option": "Option 2",
+      "mo_ta": "Đưa ra câu trả lời cho các thắc mắc về bản thân dưới dạng từ hoặc cụm từ ngắn gọn, chưa làm chủ được độ dài của lượt nói.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Speaking",
+      "khoang": "0–8",
+      "diem_tu": "0",
+      "option": "Option 3",
+      "mo_ta": "Có thể đáp lại câu hỏi cá nhân cơ bản bằng cách dùng từ/cụm từ ngắn, song chưa duy trì tốt tương tác trong lượt nói.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Speaking",
+      "khoang": "9–14",
+      "diem_tu": "9",
+      "option": "Option 1",
+      "mo_ta": "Vận dụng câu đơn để trả lời về các chủ đề gần gũi, khởi đầu việc thuật lại hoạt động đã qua bằng thì quá khứ đơn, lượt nói còn hạn chế và cần sự gợi ý.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Speaking",
+      "khoang": "9–14",
+      "diem_tu": "9",
+      "option": "Option 2",
+      "mo_ta": "Phản hồi các chủ đề quen thuộc bằng câu đơn, bước đầu tường thuật lại các sự việc trong quá khứ nhờ thì quá khứ đơn, dẫu lượt nói còn ngắn và cần người khác hỗ trợ gợi mở.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Speaking",
+      "khoang": "9–14",
+      "diem_tu": "9",
+      "option": "Option 3",
+      "mo_ta": "Có khả năng giao tiếp bằng câu đơn khi đề cập chủ đề thân thuộc, bắt đầu biết dùng thì quá khứ đơn để kể lại việc đã làm, dù thời lượng nói chưa dài và vẫn cần hỗ trợ gợi ý.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Speaking",
+      "khoang": "15–17",
+      "diem_tu": "15",
+      "option": "Option 1",
+      "mo_ta": "Trình bày liên tục khoảng 1 phút về một trải nghiệm cá nhân, đưa ra quan điểm đi kèm lý do giải thích và phối hợp linh hoạt thì quá khứ lẫn tương lai.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Speaking",
+      "khoang": "15–17",
+      "diem_tu": "15",
+      "option": "Option 2",
+      "mo_ta": "Duy trì lượt nói kéo dài tầm 1 phút để kể về một trải nghiệm, bộc lộ ý kiến cá nhân rõ ràng kèm lý do và sử dụng chuẩn xác thì quá khứ cùng thì tương lai.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Speaking",
+      "khoang": "15–17",
+      "diem_tu": "15",
+      "option": "Option 3",
+      "mo_ta": "Có thể tự tin nói suốt 1 phút về trải nghiệm thực tế, biết đưa ra nhận định có căn cứ/lý do rõ ràng và vận dụng thành thạo thì quá khứ cũng như tương lai.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Speaking",
+      "khoang": "18–20",
+      "diem_tu": "18",
+      "option": "Option 1",
+      "mo_ta": "Tham gia thảo luận về các chủ đề mang tính trừu tượng (như công nghệ, trường học) có dẫn chứng và lý do cụ thể, áp dụng câu điều kiện và thể hiện sự chủ động trong tương tác.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Speaking",
+      "khoang": "18–20",
+      "diem_tu": "18",
+      "option": "Option 2",
+      "mo_ta": "Diễn đạt và trao đổi hiệu quả các nội dung trừu tượng (công nghệ, trường học) bằng việc đưa ra lập luận, ví dụ minh họa, sử dụng câu điều kiện và duy trì tương tác tích cực.",
+      "goi_y": ""
+    },
+    {
+      "ky_nang": "Speaking",
+      "khoang": "18–20",
+      "diem_tu": "18",
+      "option": "Option 3",
+      "mo_ta": "Có khả năng luận bàn về các vấn đề mang tính chuyên sâu/trừu tượng (công nghệ, trường học) đi kèm lý do và ví dụ rõ ràng, kết hợp sử dụng câu điều kiện và chủ động dẫn dắt cuộc hội thoại.",
+      "goi_y": ""
+    }
+  ],
+  "thangLevel": [
+    {
+      "level": "A1",
+      "diem_tu": "0",
+      "lop_xep": "iGLOBAL 1",
+      "mo_ta": "Trả lời được câu hỏi trực tiếp về bản thân, viết được câu đơn."
+    },
+    {
+      "level": "A2",
+      "diem_tu": "19",
+      "lop_xep": "iGLOBAL 2",
+      "mo_ta": "Kể lại được việc đã làm, viết được tin nhắn ngắn. Dùng được thì quá khứ đơn."
+    },
+    {
+      "level": "B1",
+      "diem_tu": "38",
+      "lop_xep": "iGLOBAL 3",
+      "mo_ta": "Nêu được ý kiến kèm lý do, viết được đoạn có tổ chức, duy trì được lượt nói dài."
+    },
+    {
+      "level": "B2",
+      "diem_tu": "57",
+      "lop_xep": "iGLOBAL 4",
+      "mo_ta": "Thảo luận được vấn đề trừu tượng, viết đoạn có lập luận và ví dụ."
+    }
+  ],
+  "giaoVien": [
+    {
+      "ho_ten": "Nguyễn Thu Trang",
+      "co_so": "Cơ sở 1",
+      "trang_thai": "Đang dạy"
+    },
+    {
+      "ho_ten": "Trần Hoàng Mai",
+      "co_so": "Cơ sở 2",
+      "trang_thai": "Đang dạy"
+    },
+    {
+      "ho_ten": "Lê Ngọc Ánh",
+      "co_so": "Cơ sở 1",
+      "trang_thai": "Đang dạy"
+    },
+    {
+      "ho_ten": "Phạm Hải Yến",
+      "co_so": "Cơ sở 2",
+      "trang_thai": "Đang dạy"
+    },
+    {
+      "ho_ten": "Đỗ Thanh Huyền",
+      "co_so": "Cơ sở 1",
+      "trang_thai": "Đang dạy"
+    },
+    {
+      "ho_ten": "Hoàng Minh Châu",
+      "co_so": "Cơ sở 2",
+      "trang_thai": "Nghỉ"
+    }
+  ]
+};

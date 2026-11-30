@@ -1,0 +1,244 @@
+{
+  "nguon": "Khung điểm iGLOBAL.xlsx / tab Trang tính1",
+  "tong": 65,
+  "kyNang": [
+    {
+      "ten": "Listening",
+      "toiDa": 20,
+      "khoang": [
+        {
+          "tu": 0,
+          "den": 5,
+          "tomTat": "Hiểu thông tin cơ bản (giờ giấc, môn học, quần áo) trong hội thoại ngắn, tốc độ chậm.",
+          "options": [
+            "Lắng nghe và nắm bắt được các thông tin nền tảng (như thời gian, môn học, trang phục) qua các cuộc trao đổi ngắn được nói với tốc độ chậm rãi.",
+            "Tiếp thu được các dữ liệu cơ bản (giờ giấc, môn học, quần áo) khi nghe những bài hội thoại ngắn có tốc độ nói chậm.",
+            "Có thể nghe hiểu nội dung đơn giản về các chủ đề thiết thực (giờ giấc, môn học, trang phục) trong giao tiếp ngắn ở nhịp độ chậm."
+          ]
+        },
+        {
+          "tu": 6,
+          "den": 10,
+          "tomTat": "Hiểu hội thoại ngắn có thông tin gây nhiễu; ghi lại được một phần chi tiết (số, ngày tháng) từ một thông báo.",
+          "options": [
+            "Nắm được nội dung các bài hội thoại ngắn ngay cả khi xuất hiện thông tin gây xao nhãng, đồng thời ghi chép lại được một số dữ liệu cụ thể (như con số, ngày tháng) từ bản thông báo.",
+            "Đạt hiệu quả nghe hiểu trong đoạn hội thoại ngắn chứa yếu tố gây nhiễu và hoàn thành việc trích xuất một phần chi tiết (ngày tháng, con số) từ thông báo nghe được.",
+            "Có khả năng xử lý thông tin hội thoại ngắn dù có yếu tố bẫy/gây nhiễu, bước đầu chép lại được các dữ liệu chi tiết như số lượng hay ngày tháng từ bài thông báo."
+          ]
+        },
+        {
+          "tu": 11,
+          "den": 15,
+          "tomTat": "Ghi chính xác chi tiết (tên riêng, ngày tháng, giờ, vật dụng) từ thông báo ở tốc độ vừa; bắt đầu theo được cuộc thảo luận nhiều người.",
+          "options": [
+            "Ghi chép chính xác các dữ liệu cụ thể (tên riêng, ngày tháng, thời gian, đồ dùng) từ thông báo ở tốc độ nói trung bình, đồng thời bắt đầu bắt kịp các cuộc thảo luận nhóm nhiều người.",
+            "Ghi nhận đúng các chi tiết quan trọng (tên, giờ giấc, ngày tháng, vật dụng) từ đoạn thông báo nói tốc độ vừa phải và bước đầu nắm bắt được luồng trao đổi trong cuộc thảo luận đa bên.",
+            "Có khả năng lưu lại chính xác thông tin chi tiết (tên riêng, thời gian, ngày tháng, vật dụng) khi nghe thông báo ở tốc độ vừa và khởi đầu việc theo dõi được hội thoại đa nhân vật."
+          ]
+        },
+        {
+          "tu": 16,
+          "den": 20,
+          "tomTat": "Theo được cuộc thảo luận nhiều người ở tốc độ tự nhiên; nhận ra quan điểm, lý do của từng người và ý chính của cuộc trao đổi.",
+          "options": [
+            "Theo kịp các cuộc thảo luận nhiều bên ở tốc độ nói tự nhiên, xác định rõ góc nhìn, lập luận của từng cá nhân cũng như chủ đề cốt lõi của cuộc trao đổi.",
+            "Nắm bắt trọn vẹn nội dung trao đổi nhóm ở nhịp độ nói tự nhiên, phân biệt chuẩn xác quan điểm, lý do của từng người tham gia và ý chính toàn bài.",
+            "Có khả năng lắng nghe và thấu hiểu cuộc trò chuyện đa người ở tốc độ thực tế, nhận diện tốt ý kiến, căn nguyên của từng đối tượng cùng thông điệp trung tâm."
+          ]
+        }
+      ]
+    },
+    {
+      "ten": "Reading",
+      "toiDa": 15,
+      "khoang": [
+        {
+          "tu": 0,
+          "den": 3,
+          "tomTat": "Hiểu biển báo, thông báo và tin nhắn ngắn trong bối cảnh quen thuộc.",
+          "options": [
+            "Đọc hiểu được các biển hiệu, thông báo cùng các tin nhắn ngắn thuộc các ngữ cảnh gần gũi đời thường.",
+            "Nắm bắt chính xác ý nghĩa của biển báo, thông báo và tin nhắn ngắn xuất hiện trong môi trường thân thuộc.",
+            "Có khả năng tiếp nhận và hiểu thông điệp từ biển báo, bản thông báo hay tin nhắn ngắn trong những ngữ cảnh quen thuộc."
+          ]
+        },
+        {
+          "tu": 4,
+          "den": 7,
+          "tomTat": "Hiểu tin nhắn ngắn; bắt đầu tìm được thông tin trong bài đọc khoảng 150 từ.",
+          "options": [
+            "Nắm được nội dung các tin nhắn ngắn và bước đầu định vị/trích xuất được thông tin cần thiết trong bài đọc khoảng 150 từ.",
+            "Đọc hiểu các đoạn tin nhắn ngắn, đồng thời bắt đầu khai thác thành công dữ liệu từ văn bản đọc có độ dài khoảng 150 từ.",
+            "Có thể xử lý thông tin từ tin nhắn ngắn và khởi đầu kỹ năng tìm kiếm chi tiết trong các bài đọc tầm 150 từ."
+          ]
+        },
+        {
+          "tu": 8,
+          "den": 11,
+          "tomTat": "Hiểu bài viết kể chuyện khoảng 150 từ, nhận ra lý do, so sánh và nhận xét của người viết.",
+          "options": [
+            "Đọc hiểu văn bản tự sự/kể chuyện dài khoảng 150 từ, xác định được nguyên do, phép so sánh cùng quan điểm/nhận xét của tác giả.",
+            "Nắm trọn nội dung bài kể chuyện độ dài khoảng 150 từ, phân tích được lý do, sự so sánh và nhận định cá nhân từ người viết.",
+            "Có khả năng làm chủ bài đọc dạng kể chuyện khoảng 150 từ, đồng thời nhận biết rõ các chi tiết lý giải, điểm so sánh và góc nhìn đánh giá của người viết."
+          ]
+        },
+        {
+          "tu": 12,
+          "den": 15,
+          "tomTat": "Đọc hiểu bài báo 250–350 từ; bước đầu xác định được ý chính từng đoạn và phân biệt thông tin có / không có trong bài.",
+          "options": [
+            "Đọc hiểu bài báo dung lượng 250–350 từ, bước đầu xác định được đại ý của từng đoạn văn và phân định rõ dữ liệu xuất hiện hoặc không xuất hiện trong bài.",
+            "Nắm vững nội dung bài báo từ 250 đến 350 từ, chắt lọc đúng ý chính từng đoạn và phân biệt chuẩn xác thông tin có hay không có trong bài.",
+            "Có khả năng xử lý bài đọc dạng báo chí dài 250–350 từ, khởi đầu việc tổng hợp ý chính theo từng đoạn và kiểm chứng tính có/không của thông tin trong văn bản."
+          ]
+        }
+      ]
+    },
+    {
+      "ten": "Writing",
+      "toiDa": 10,
+      "khoang": [
+        {
+          "tu": 0,
+          "den": 3,
+          "tomTat": "Chia đúng một số dạng động từ hoặc so sánh cơ bản trong câu; bài email chưa hoàn thành hoặc chỉ có vài câu rời rạc.",
+          "options": [
+            "Chia chính xác một số dạng động từ hoặc hình thức so sánh cơ bản trong câu, tuy nhiên bài email chưa hoàn chỉnh hoặc mới dừng lại ở vài câu đơn lẻ, thiếu tính liên kết.",
+            "Sử dụng đúng một số cấu trúc chia động từ và so sánh đơn giản, nhưng bài email chưa được hoàn thiện đầy đủ hoặc chỉ gồm một số câu rời rạc.",
+            "Có khả năng biến đổi đúng dạng động từ hoặc các mẫu so sánh nền tảng trong câu, song bài email chưa dứt điểm hoặc chỉ mới viết được vài câu đơn lẻ."
+          ]
+        },
+        {
+          "tu": 4,
+          "den": 6,
+          "tomTat": "Viết được email ngắn nêu một vài ý theo yêu cầu, chủ yếu câu đơn, nối ý bằng and / then.",
+          "options": [
+            "Soạn thảo được bức email ngắn thể hiện một vài ý theo đúng đề bài, chủ yếu sử dụng các câu đơn và liên kết các ý tưởng bằng từ nối and / then.",
+            "Hoàn thành thư điện tử ngắn đáp ứng được một số yêu cầu đề ra, vận dụng linh hoạt câu đơn cùng các từ liên kết cơ bản như and / then.",
+            "Có khả năng viết email ngắn trình bày một vài ý tưởng theo yêu cầu, xây dựng bài viết dựa trên các câu đơn và nối ý đơn giản bằng and / then."
+          ]
+        },
+        {
+          "tu": 7,
+          "den": 8,
+          "tomTat": "Viết email đủ các ý yêu cầu, có mở và kết, có từ nối chỉ lý do / đối lập; ngôn ngữ còn trong phạm vi an toàn.",
+          "options": [
+            "Viết email đầy đủ các ý theo đề bài với phần mở đầu và kết thúc rõ ràng, vận dụng từ nối chỉ nguyên nhân hoặc đối lập, dù cách dùng từ và ngữ pháp còn mang tính an toàn.",
+            "Tạo lập bài email hoàn chỉnh về nội dung, có đủ mở bài và kết bài, biết dùng từ nối thể hiện lý do hay sự tương phản, sử dụng văn phong và từ vựng trong phạm vi an toàn.",
+            "Có khả năng trình bày thư điện tử đáp ứng trọn vẹn các yêu cầu, kết cấu rõ ràng với mở và kết bài, sử dụng từ liên kết chỉ đối lập/lý do nhưng chưa mạo hiểm với các cấu trúc ngôn ngữ phức tạp."
+          ]
+        },
+        {
+          "tu": 9,
+          "den": 10,
+          "tomTat": "Viết email đủ ý, mỗi ý đều được triển khai; dùng câu phức và nhiều thì chính xác, lỗi không ảnh hưởng đến nghĩa.",
+          "options": [
+            "Viết email đáp ứng đầy đủ và triển khai sâu từng ý tưởng, áp dụng chính xác các câu phức cùng nhiều thì khác nhau, các lỗi nhỏ phát sinh không làm ảnh hưởng tới thông điệp.",
+            "Đạt hiệu quả diễn đạt cao trong email với các ý được mở rộng rõ ràng, vận dụng thành thạo câu phức và đa dạng thì ngữ pháp, lỗi sai không gây cản trở việc hiểu nghĩa.",
+            "Có khả năng hoàn thiện email trọn vẹn, diễn giải chi tiết từng luận điểm, kết hợp nhuần nhuyễn các câu phức và thì ngữ pháp chuẩn xác với sai sót tối thiểu không ảnh hưởng tới nội dung."
+          ]
+        }
+      ]
+    },
+    {
+      "ten": "Speaking",
+      "toiDa": 20,
+      "khoang": [
+        {
+          "tu": 0,
+          "den": 8,
+          "tomTat": "Trả lời câu hỏi về bản thân bằng từ hoặc cụm từ ngắn; chưa duy trì được lượt nói.",
+          "options": [
+            "Phản hồi các câu hỏi thông tin cá nhân bằng từ đơn lẻ hoặc cụm từ ngắn, chưa có khả năng duy trì lượt hội thoại kéo dài.",
+            "Đưa ra câu trả lời cho các thắc mắc về bản thân dưới dạng từ hoặc cụm từ ngắn gọn, chưa làm chủ được độ dài của lượt nói.",
+            "Có thể đáp lại câu hỏi cá nhân cơ bản bằng cách dùng từ/cụm từ ngắn, song chưa duy trì tốt tương tác trong lượt nói."
+          ]
+        },
+        {
+          "tu": 9,
+          "den": 14,
+          "tomTat": "Trả lời bằng câu đơn về chủ đề quen thuộc; bắt đầu kể lại được việc đã làm bằng thì quá khứ đơn; lượt nói dài còn ngắn, cần gợi ý.",
+          "options": [
+            "Vận dụng câu đơn để trả lời về các chủ đề gần gũi, khởi đầu việc thuật lại hoạt động đã qua bằng thì quá khứ đơn, lượt nói còn hạn chế và cần sự gợi ý.",
+            "Phản hồi các chủ đề quen thuộc bằng câu đơn, bước đầu tường thuật lại các sự việc trong quá khứ nhờ thì quá khứ đơn, dẫu lượt nói còn ngắn và cần người khác hỗ trợ gợi mở.",
+            "Có khả năng giao tiếp bằng câu đơn khi đề cập chủ đề thân thuộc, bắt đầu biết dùng thì quá khứ đơn để kể lại việc đã làm, dù thời lượng nói chưa dài và vẫn cần hỗ trợ gợi ý."
+          ]
+        },
+        {
+          "tu": 15,
+          "den": 17,
+          "tomTat": "Nói liên tục khoảng 1 phút về một trải nghiệm; nêu ý kiến kèm lý do; dùng được thì quá khứ và tương lai.",
+          "options": [
+            "Trình bày liên tục khoảng 1 phút về một trải nghiệm cá nhân, đưa ra quan điểm đi kèm lý do giải thích và phối hợp linh hoạt thì quá khứ lẫn tương lai.",
+            "Duy trì lượt nói kéo dài tầm 1 phút để kể về một trải nghiệm, bộc lộ ý kiến cá nhân rõ ràng kèm lý do và sử dụng chuẩn xác thì quá khứ cùng thì tương lai.",
+            "Có thể tự tin nói suốt 1 phút về trải nghiệm thực tế, biết đưa ra nhận định có căn cứ/lý do rõ ràng và vận dụng thành thạo thì quá khứ cũng như tương lai."
+          ]
+        },
+        {
+          "tu": 18,
+          "den": 20,
+          "tomTat": "Thảo luận được vấn đề trừu tượng (công nghệ, trường học) với lý do và ví dụ; dùng câu điều kiện; chủ động tương tác.",
+          "options": [
+            "Tham gia thảo luận về các chủ đề mang tính trừu tượng (như công nghệ, trường học) có dẫn chứng và lý do cụ thể, áp dụng câu điều kiện và thể hiện sự chủ động trong tương tác.",
+            "Diễn đạt và trao đổi hiệu quả các nội dung trừu tượng (công nghệ, trường học) bằng việc đưa ra lập luận, ví dụ minh họa, sử dụng câu điều kiện và duy trì tương tác tích cực.",
+            "Có khả năng luận bàn về các vấn đề mang tính chuyên sâu/trừu tượng (công nghệ, trường học) đi kèm lý do và ví dụ rõ ràng, kết hợp sử dụng câu điều kiện và chủ động dẫn dắt cuộc hội thoại."
+          ]
+        }
+      ]
+    }
+  ],
+  "level": [
+    {
+      "tu": 0,
+      "den": 18,
+      "lop": "iGLOBAL 1",
+      "cefr": "A1",
+      "dauVao": "Trả lời được câu hỏi trực tiếp về bản thân, viết được câu đơn.",
+      "dauRa": {
+        "Listening": "Hiểu phần giới thiệu, hội thoại và bài nói ngắn về chủ đề hằng ngày (trường học, gia đình, thói quen, đồ ăn, thể thao); nhận ra ngày tháng, người nói và từ khóa.",
+        "Reading": "Hiểu bài blog, bài báo, hồ sơ cá nhân về chủ đề quen thuộc; nhận ra từ nối, ý kiến; dùng hình ảnh và ngữ cảnh để đoán nghĩa từ mới.",
+        "Writing": "Viết hồ sơ cá nhân, bài đăng, tin nhắn, đoạn mô tả; dùng đúng dấu câu, chữ hoa; nối và sắp xếp ý theo trình tự.",
+        "Speaking": "Giới thiệu bản thân; nói về ngày tháng, số lượng, giá cả; đưa ra gợi ý; nói về khả năng; dùng đúng ngữ điệu câu hỏi."
+      }
+    },
+    {
+      "tu": 19,
+      "den": 37,
+      "lop": "iGLOBAL 2",
+      "cefr": "A2",
+      "dauVao": "Kể lại được việc đã làm, viết được tin nhắn ngắn. Dùng được thì quá khứ đơn.",
+      "dauRa": {
+        "Listening": "Hiểu ý chính và chi tiết trong hội thoại về dự định, sự việc đã qua, du lịch, công nghệ; nhận ra mục đích và cảm xúc của người nói.",
+        "Reading": "Tìm ý chính và chi tiết trong blog, bài nhận xét, tin tức; đoán nghĩa từ ngữ cảnh và cấu tạo từ (tiền tố, hậu tố).",
+        "Writing": "Lên ý và viết blog, bài nhận xét, email, bài đăng có chia đoạn và từ nối trình tự, đúng văn phong.",
+        "Speaking": "Xử lý tình huống hằng ngày (mời, xin phép, hỏi đường, gọi món, đi du lịch); mô tả người, nơi chốn, sự việc đã qua, dự định và trải nghiệm."
+      }
+    },
+    {
+      "tu": 38,
+      "den": 56,
+      "lop": "iGLOBAL 3",
+      "cefr": "B1",
+      "dauVao": "Nêu được ý kiến kèm lý do, viết được đoạn có tổ chức, duy trì được lượt nói dài.",
+      "dauRa": {
+        "Listening": "Theo được hội thoại và thảo luận về nhiều chủ đề; nhận ra quan điểm, thái độ, mục đích người nói và ghi chú khi nghe; làm quen dạng bài nghe IELTS.",
+        "Reading": "Xác định ý chính, mục đích và thái độ người viết trong bài báo, tiểu sử, truyện; suy luận nghĩa từ ngữ cảnh; làm quen dạng bài đọc IELTS.",
+        "Writing": "Lên ý, viết nháp và chỉnh sửa email, bài nhận xét, truyện, tiểu sử, bài báo có chia đoạn, đúng văn phong; trả lời được đề viết kiểu IELTS.",
+        "Speaking": "Nêu và bảo vệ ý kiến về chủ đề trừu tượng; nói được lượt dài; duy trì hội thoại; trả lời câu hỏi kiểu IELTS có tổ chức."
+      }
+    },
+    {
+      "tu": 57,
+      "den": 75,
+      "lop": "iGLOBAL 4",
+      "cefr": "B2",
+      "dauVao": "Thảo luận được vấn đề trừu tượng, viết đoạn có lập luận và ví dụ.",
+      "dauRa": {
+        "Listening": "Theo được bài nói và thảo luận dài về chủ đề trừu tượng, thời sự; nhận ra thái độ, quan điểm, hàm ý và chi tiết; làm được cả 4 phần bài nghe IELTS.",
+        "Reading": "Xác định ý chính, thái độ người viết và hàm ý trong bài báo, đề xuất, bài nêu ý kiến; làm được các dạng bài đọc IELTS như True / False / Not Given, Matching Headings.",
+        "Writing": "Lên ý, viết nháp và biên tập bài nêu ý kiến, bài kể, bài định hướng nghề nghiệp, đề xuất với các đoạn văn mạch lạc, chọn văn phong phù hợp người đọc; làm được IELTS Writing Task 1 và Task 2.",
+        "Speaking": "Duy trì hội thoại dài; bảo vệ quan điểm bằng lý lẽ và dẫn chứng; thuyết trình có tổ chức về chủ đề đã tìm hiểu; làm được IELTS Speaking Part 2 và Part 3."
+      }
+    }
+  ]
+}

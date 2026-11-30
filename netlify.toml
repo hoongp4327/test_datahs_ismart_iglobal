@@ -1,0 +1,43 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
+
+# Gọi API gọn hơn: /api/result -> netlify function
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/:splat"
+  status = 200
+
+# Trang hướng dẫn sử dụng: file tĩnh trong public/huong-dan (tạo bằng scripts/xuat-huong-dan.mjs).
+# Phải đứng trước SPA fallback, nếu không trang sẽ rơi vào React và bị đưa về trang chủ.
+[[redirects]]
+  from = "/huong-dan/hoc-sinh"
+  to = "/huong-dan/hoc-sinh.html"
+  status = 200
+
+[[redirects]]
+  from = "/huong-dan/giao-vien"
+  to = "/huong-dan/giao-vien.html"
+  status = 200
+
+# SPA fallback: mọi route khác trả về index.html
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# Trang quản trị: không cho máy tìm kiếm lập chỉ mục, không lộ link qua Referer
+[[headers]]
+  for = "/quan-tri"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    Referrer-Policy = "no-referrer"

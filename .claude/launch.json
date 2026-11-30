@@ -1,0 +1,29 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "iglobal-web",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev:vite",
+        "--",
+        "--port",
+        "5190"
+      ],
+      "port": 5190
+    },
+    {
+      "name": "iglobal-web-mau",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev:mau",
+        "--",
+        "--port",
+        "5191"
+      ],
+      "port": 5191
+    }
+  ]
+}
