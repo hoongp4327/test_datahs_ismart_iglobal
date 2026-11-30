@@ -17,21 +17,21 @@ type DapAnCau =
   | { diem: number; giaoVienCham: true; goiY: string };
 
 export const DAP_AN: Record<string, DapAnCau> = {
-  // ---------- LISTENING (10 câu × 2 điểm = 20) ----------
-  // TODO: Google Form không công khai đáp án — trung tâm điền đáp án theo audio gốc.
-  // Part 1 (chọn A/B/C)
-  "L1-1": { diem: 2, dung: null }, // A 6:00 · B 6:30 · C 7:00
-  "L1-2": { diem: 2, dung: null }, // A maths · B science · C English
-  "L1-3": { diem: 2, dung: null }, // A a blue jacket · B a green jacket · C a green shirt
-  // Part 2 (điền MỘT TỪ hoặc MỘT SỐ): liệt kê mọi cách viết chấp nhận được, ví dụ ["8", "eight"].
-  "L2-1": { diem: 2, dung: null }, // Marshview ____ Centre
-  "L2-2": { diem: 2, dung: null }, // Saturday, ____ April
-  "L2-3": { diem: 2, dung: null }, // ____ a.m.
-  "L2-4": { diem: 2, dung: null }, // a ____
-  // Part 3 (chọn A/B/C)
-  "L3-1": { diem: 2, dung: null },
-  "L3-2": { diem: 2, dung: null },
-  "L3-3": { diem: 2, dung: null },
+  // ---------- LISTENING (20) ----------
+  // Nguồn: sheet "iGLOBAL_Diagnostic Test V3 TH", tab LISTENING.
+  // Part 1: 3 câu × 1 = 3 (MCQ A/B/C)
+  "L1-1": { diem: 1, dung: ["A"] }, // 6:00
+  "L1-2": { diem: 1, dung: ["B"] }, // science
+  "L1-3": { diem: 1, dung: ["B"] }, // a green jacket
+  // Part 2: 4 câu × 2 = 8 (điền MỘT TỪ hoặc MỘT SỐ, không phân biệt hoa thường)
+  "L2-1": { diem: 2, dung: ["wetlands"] }, // Marshview Wetlands Centre
+  "L2-2": { diem: 2, dung: ["15", "15th", "fifteenth"] },
+  "L2-3": { diem: 2, dung: ["7:00", "7", "seven", "7am", "7 am", "7 a.m.", "7.00", "07:00", "7:00 am", "7:00 a.m."] },
+  "L2-4": { diem: 2, dung: ["hat"] },
+  // Part 3: 3 câu × 3 = 9 (MCQ A/B/C)
+  "L3-1": { diem: 3, dung: ["A"] }, // He needs his phone to contact his family.
+  "L3-2": { diem: 3, dung: ["B"] }, // It took too much lesson time.
+  "L3-3": { diem: 3, dung: ["B"] }, // How phone use in lessons should be controlled
 
   // ---------- READING (15) ----------
   // Part 1: 3 câu × 1 = 3. Hình: thư viện đóng cửa tới 2 p.m. · tin nhắn của Sofia · cấm ăn uống phòng máy
@@ -56,9 +56,11 @@ export const DAP_AN: Record<string, DapAnCau> = {
     diem: 7,
     giaoVienCham: true,
     goiY:
-      "Email 50–70 từ, đủ 3 ý: lý do chuyển trường · điều sẽ nhớ ở trường cũ và vì sao · một câu hỏi về trường của Ben. " +
-      "Thang gợi ý: 0–1 chưa thành email, vài câu rời rạc · 2–3 nêu được vài ý, chủ yếu câu đơn, nối bằng and/then · " +
-      "4–5 đủ ý, có mở và kết, có từ nối chỉ lý do/đối lập · 6–7 đủ ý, mỗi ý được triển khai, câu phức và nhiều thì chính xác.",
+      "Chấm theo rubric, cộng 3 tiêu chí (không ước lượng tổng rồi chia ngược). " +
+      "A. Nội dung 0–3: 3 = đủ 3 ý, mỗi ý có câu triển khai · 2 = đủ 3 ý nhưng có ý chỉ nhắc qua · 1 = thiếu ý hoặc lạc đề quá nửa · 0 = bỏ trắng/lạc đề/chép đề. " +
+      "B. Bố cục, liên kết 0–2: 2 = có chào và kết thư, ≥3 từ nối khác nhau (có từ chỉ lý do/đối lập) · 1 = câu rời rạc hoặc thiếu mở/kết, chỉ and/then · 0 = không có trình tự. " +
+      "C. Ngôn ngữ 0–2: 2 = ≥2 câu phức, dùng đúng thì đề yêu cầu, lỗi nhỏ · 1 = chủ yếu câu đơn, hiện tại đơn, lỗi làm chậm người đọc · 0 = không hiểu được hoặc quá ngắn. " +
+      "Tham khảo: 7 ≈ iGLOBAL 3+ · 6 ≈ iGLOBAL 3 · 5 ≈ iGLOBAL 2–3 · 3–4 ≈ iGLOBAL 2 · 1–2 ≈ iGLOBAL 1.",
   },
 };
 

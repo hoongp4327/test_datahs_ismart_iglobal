@@ -60,6 +60,11 @@ for (; i < rows.length; i++) {
   if (kn && level.length) level.at(-1).dauRa[kn] = o(i, 5);
 }
 
+// Mốc tổng điểm xếp lớp theo bảng "Tổng điểm & Xếp lớp (iGLOBAL)" của đề V3 (tổng 65, 4 khoảng đều).
+// File Excel khung điểm còn ghi 0–75 (sao từ iLEAD) nên ghi đè ở đây. Chỉ dùng để sắp thứ tự lớp.
+const MOC_TONG = [[0, 16], [17, 32], [33, 48], [49, 65]];
+level.forEach((l, i) => { if (MOC_TONG[i]) [l.tu, l.den] = MOC_TONG[i]; });
+
 // Kiểm tra: khoảng liền nhau từ 0 tới tối đa, mỗi khoảng đủ 3 option.
 const loi = [];
 for (const k of kyNang) {

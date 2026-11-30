@@ -190,7 +190,7 @@
   "level": [
     {
       "tu": 0,
-      "den": 18,
+      "den": 16,
       "lop": "iGLOBAL 1",
       "cefr": "A1",
       "dauVao": "Trả lời được câu hỏi trực tiếp về bản thân, viết được câu đơn.",
@@ -202,8 +202,8 @@
       }
     },
     {
-      "tu": 19,
-      "den": 37,
+      "tu": 17,
+      "den": 32,
       "lop": "iGLOBAL 2",
       "cefr": "A2",
       "dauVao": "Kể lại được việc đã làm, viết được tin nhắn ngắn. Dùng được thì quá khứ đơn.",
@@ -215,8 +215,8 @@
       }
     },
     {
-      "tu": 38,
-      "den": 56,
+      "tu": 33,
+      "den": 48,
       "lop": "iGLOBAL 3",
       "cefr": "B1",
       "dauVao": "Nêu được ý kiến kèm lý do, viết được đoạn có tổ chức, duy trì được lượt nói dài.",
@@ -228,8 +228,8 @@
       }
     },
     {
-      "tu": 57,
-      "den": 75,
+      "tu": 49,
+      "den": 65,
       "lop": "iGLOBAL 4",
       "cefr": "B2",
       "dauVao": "Thảo luận được vấn đề trừu tượng, viết đoạn có lập luận và ví dụ.",

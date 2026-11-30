@@ -381,6 +381,8 @@
 .qt-cc-noi-tranh summary { cursor: pointer; font-weight: 700; font-size: 14px; }
 .qt-cc-noi-tranh > div { margin-top: 10px; font-size: 13px; }
 .qt-cc-noi-luoi { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 8px; margin-top: 6px; }
+.qt-cc-noi-luoi figure { margin: 0; }
+.qt-cc-noi-luoi figcaption { font-size: 12px; margin-top: 4px; line-height: 1.4; }
 .qt-cc-noi-luoi img { width: 100%; display: block; border-radius: 8px; border: 1px solid var(--line); }
 
 .qt-cc-cau {

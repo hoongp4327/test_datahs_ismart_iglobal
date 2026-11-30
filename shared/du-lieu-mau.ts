@@ -798,19 +798,19 @@ export default {
     },
     {
       "level": "A2",
-      "diem_tu": "19",
+      "diem_tu": "17",
       "lop_xep": "iGLOBAL 2",
       "mo_ta": "Kể lại được việc đã làm, viết được tin nhắn ngắn. Dùng được thì quá khứ đơn."
     },
     {
       "level": "B1",
-      "diem_tu": "38",
+      "diem_tu": "33",
       "lop_xep": "iGLOBAL 3",
       "mo_ta": "Nêu được ý kiến kèm lý do, viết được đoạn có tổ chức, duy trì được lượt nói dài."
     },
     {
       "level": "B2",
-      "diem_tu": "57",
+      "diem_tu": "49",
       "lop_xep": "iGLOBAL 4",
       "mo_ta": "Thảo luận được vấn đề trừu tượng, viết đoạn có lập luận và ví dụ."
     }
