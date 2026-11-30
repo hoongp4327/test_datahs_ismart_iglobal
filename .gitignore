@@ -15,3 +15,6 @@ huong-dan/*.pdf
 # Ảnh/audio gốc trung tâm gửi (đã chuyển vào public/)
 /Image/
 /Audio/
+
+# Code.gs đã gắn TOKEN thật — chỉ để dán vào Apps Script, không commit
+apps-script/*.local.gs
