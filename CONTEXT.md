@@ -1,5 +1,11 @@
 # Bối cảnh dự án — Website tra cứu kết quả học sinh iGLOBAL
 
+> **Triển khai iGLOBAL (30/11/2026):** Netlify site `testdatahs-iglobal` (team ismart) →
+> https://testdatahs-iglobal.netlify.app · Google Sheet "iGLOBAL - Kết quả học sinh (website tra cứu)"
+> (ID `1vWw0wBuHdtSLxTAjJHE7k3O-PxKN3IoXof2j622AjlU`) · Apps Script gắn trong sheet, Code.gs phienBan 4.
+> Env trên Netlify: APPS_SCRIPT_URL, APPS_SCRIPT_TOKEN, ADMIN_KEY (giá trị ở `.env`, không commit).
+> Đang deploy bằng CLI (`npx netlify-cli deploy --prod --build`), CHƯA nối GitHub để tự build.
+>
 > Bản tách riêng cho chương trình **iGLOBAL** (nhân bản từ dự án iLEAD, repo, sheet, Apps Script,
 > Netlify site và khoá riêng — không dùng chung gì với bản iLEAD). Mã học sinh có tiền tố **IG-**.
 > Đề: Google Form "iGLOBAL PLACEMENT TEST V3 TH" → `shared/placement/de-thi.ts`. Khung điểm: file
