@@ -87,6 +87,68 @@ function traVeJson(obj) {
 }
 
 /**
+ * Ghi công thức vào các ô theo đúng dấu phân cách đối số của sheet.
+ * ds = [[range, '=IF(A2="","x",B2)'], ...] — công thức viết kiểu tiếng Anh (dấu phẩy).
+ * Sheet vùng Việt Nam dùng dấu ; : thử công thức đầu, thấy #ERROR! thì đổi sang ; cho tất cả.
+ * Kết quả dò lưu theo vùng vào Script Properties để lần sau khỏi dò lại (khỏi chờ flush).
+ */
+function ghiCongThuc(ss, ds) {
+  if (!ds.length) return;
+  var props = PropertiesService.getScriptProperties();
+  var khoa = 'DAU_CONG_THUC_' + ss.getSpreadsheetLocale();
+  var dau = props.getProperty(khoa);
+  if (!dau) {
+    ds[0][0].setFormula(ds[0][1]);
+    SpreadsheetApp.flush();
+    dau = /^#(ERROR|NAME)/.test(ds[0][0].getDisplayValue()) ? ';' : ',';
+    props.setProperty(khoa, dau);
+  }
+  ds.forEach(function (x) {
+    x[0].setFormula(dau === ';' ? doiDauPhay(x[1]) : x[1]);
+  });
+}
+
+/** Đổi dấu , giữa các đối số thành ; — bỏ qua dấu phẩy nằm trong chuỗi "...". */
+function doiDauPhay(ct) {
+  var ra = '';
+  var trongChuoi = false;
+  for (var i = 0; i < ct.length; i++) {
+    var c = ct.charAt(i);
+    if (c === '"') trongChuoi = !trongChuoi;
+    ra += !trongChuoi && c === ',' ? ';' : c;
+  }
+  return ra;
+}
+
+/**
+ * CHẠY TAY MỘT LẦN nếu tab PlacementTest có ô công thức báo #ERROR! (bài nộp trước khi có
+ * ghiCongThuc, trên sheet vùng Việt Nam). Sửa các ô đó sang dấu ; và nhớ lựa chọn cho lần sau.
+ */
+function suaCongThucPlacement() {
+  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  var sh = ss.getSheetByName(TAB_PLACEMENT);
+  if (!sh || sh.getLastRow() < 2) {
+    Logger.log('Tab PlacementTest chưa có bài nào.');
+    return;
+  }
+  var vung = sh.getRange(2, 1, sh.getLastRow() - 1, sh.getLastColumn());
+  var ct = vung.getFormulas();
+  var hien = vung.getDisplayValues();
+  var sua = 0;
+  for (var r = 0; r < ct.length; r++) {
+    for (var c = 0; c < ct[r].length; c++) {
+      if (ct[r][c] && /^#(ERROR|NAME)/.test(hien[r][c])) {
+        sh.getRange(r + 2, c + 1).setFormula(doiDauPhay(ct[r][c]));
+        sua++;
+      }
+    }
+  }
+  SpreadsheetApp.flush();
+  if (sua) PropertiesService.getScriptProperties().setProperty('DAU_CONG_THUC_' + ss.getSpreadsheetLocale(), ';');
+  Logger.log('Đã sửa ' + sua + ' ô công thức.');
+}
+
+/**
  * CHẠY TAY MỘT LẦN (chọn hàm này trên thanh công cụ → Chạy).
  * Chạy lại bất cứ lúc nào — ví dụ sau khi thêm option mới vào tab MoTaKyNang.
  *
@@ -253,13 +315,15 @@ function nopBaiTest(dong, congThuc, chuThich, rangBuoc) {
     });
     sh.getRange(dongMoi, 1, 1, hang.length).setValues([hang]);
 
-    // Công thức ghi riêng bằng setFormula: hàm này LUÔN hiểu cú pháp tiếng Anh (dấu phẩy),
-    // bất kể vùng của sheet. Ghi qua setValues thì sheet đặt vùng Việt Nam (dùng dấu ;)
-    // đọc sai cú pháp và báo #ERROR!.
+    // Công thức website gửi viết kiểu tiếng Anh (dấu phẩy). Sheet đặt vùng Việt Nam lại dùng
+    // dấu ; giữa các đối số — đã đo trên sheet iGLOBAL: setFormula với dấu phẩy ra #ERROR!.
+    // ghiCongThuc tự chọn đúng dấu theo sheet.
+    var cacCongThuc = [];
     for (var f = 0; f < tieuDe.length; f++) {
       var ct = congThuc[tieuDe[f]];
-      if (ct) sh.getRange(dongMoi, f + 1).setFormula(String(ct).replace(/\{([a-zA-Z0-9_-]+)\}/g, diaChi));
+      if (ct) cacCongThuc.push([sh.getRange(dongMoi, f + 1), String(ct).replace(/\{([a-zA-Z0-9_-]+)\}/g, diaChi)]);
     }
+    ghiCongThuc(ss, cacCongThuc);
 
     // Kết quả lưu vào mã học sinh: điểm máy chấm vào thẳng dòng của mã trong KetQua.
     // Tên giáo viên đã nhập sẵn thì giữ; chưa có thì lấy tên học sinh tự gõ.
