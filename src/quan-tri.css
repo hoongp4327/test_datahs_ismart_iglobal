@@ -376,15 +376,6 @@
 
 .qt-cc-tranh { width: 100%; max-width: 560px; border-radius: 10px; border: 1px solid var(--line); }
 
-/* Tranh thi Speaking — giáo viên mở cho học sinh xem */
-.qt-cc-noi-tranh { border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; }
-.qt-cc-noi-tranh summary { cursor: pointer; font-weight: 700; font-size: 14px; }
-.qt-cc-noi-tranh > div { margin-top: 10px; font-size: 13px; }
-.qt-cc-noi-luoi { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 8px; margin-top: 6px; }
-.qt-cc-noi-luoi figure { margin: 0; }
-.qt-cc-noi-luoi figcaption { font-size: 12px; margin-top: 4px; line-height: 1.4; }
-.qt-cc-noi-luoi img { width: 100%; display: block; border-radius: 8px; border: 1px solid var(--line); }
-
 .qt-cc-cau {
   display: grid; gap: 6px; padding: 12px 14px;
   border: 1px solid var(--line); border-radius: 10px;
@@ -397,7 +388,9 @@
   font-size: 15.5px; font-weight: 700; color: var(--ink);
 }
 .qt-cc-tra-loi.is-trong { color: var(--muted); font-style: italic; font-weight: 500; background: var(--bg); border-left-color: var(--line); }
-.qt-cc-goi-y { font-size: 12.5px; color: var(--muted); }
+.qt-cc-goi-y { font-size: 12.5px; color: var(--muted); line-height: 1.5; }
+.qt-cc-goi-y p { margin: 2px 0; }
+.qt-cc-goi-y-tc { margin-top: 8px !important; color: var(--ink); }
 .qt-cc-chon { display: flex; align-items: center; gap: 6px; }
 .qt-cc-chon button {
   width: 40px; height: 36px; border-radius: 8px; cursor: pointer;

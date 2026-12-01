@@ -19,30 +19,6 @@ import XepLop from "../components/XepLop";
  * số hiển thị ở đây — trình duyệt chỉ gửi phần giáo viên chấm.
  */
 
-/**
- * Đề thi Speaking trực tiếp (sheet "iGLOBAL_Diagnostic Test V3 TH", tab SPEAKING) — tranh để giáo viên
- * chia sẻ màn hình cho học sinh. Điểm: Part 1 (0–5) + Part 2 (0–5) + Part 3 (2 tiêu chí × 0–5) = 20.
- */
-const TRANH_NOI = [
-  {
-    ten: "Part 2 · Long turn (0–5)",
-    huongDan: "Chọn MỘT cue card theo mức học sinh thể hiện ở Part 1. Đọc to đề, cho 20 giây chuẩn bị, bấm giờ 1 phút.",
-    tranh: [
-      { anh: "/images/placement/s2-a.webp", nhan: "Cue A · iGLOBAL 2–3 · MẶC ĐỊNH", ghiChu: "Describe a trip you enjoyed. Bắt buộc dùng thì quá khứ." },
-      { anh: "/images/placement/s2-b.webp", nhan: "Cue B · iGLOBAL 3–4", ghiChu: "Something you have learned recently. Dùng khi trả lời tốt Q4. Bắt buộc hiện tại hoàn thành." },
-      { anh: "/images/placement/s2-c.webp", nhan: "Cue C · iGLOBAL 4", ghiChu: "A person who has influenced you. CHỈ dùng khi Part 1 đạt 4–5." },
-    ],
-  },
-  {
-    ten: "Part 3 · Opinion exchange (2 tiêu chí × 0–5)",
-    huongDan: "Hỏi cả hai câu. Học sinh chỉ trả lời yes/no thì hỏi follow-up MỘT lần rồi mới chấm.",
-    tranh: [
-      { anh: "/images/placement/s3-a.webp", nhan: "Q6 · iGLOBAL 3–4", ghiChu: "Should students use phones at school? Follow-up: example? why?" },
-      { anh: "/images/placement/s3-b.webp", nhan: "Q7 · iGLOBAL 4 · BẮT BUỘC", ghiChu: "How will technology change the way we learn? Follow-up: good thing?" },
-    ],
-  },
-];
-
 export type CauW2 = { id: string; de: string; goiY: string; toiDa: number };
 export type ChoCham = {
   bai: Row[];
@@ -381,7 +357,18 @@ export default function ChamPlacement({
                     </div>
                     <div className={`qt-cc-tra-loi${traLoi ? "" : " is-trong"}`}>{traLoi || "(bỏ trống)"}</div>
                     {traLoi ? <div className="qt-nho">{demTu(traLoi)} từ</div> : null}
-                    <div className="qt-cc-goi-y">Gợi ý: {c.goiY}</div>
+                    <div className="qt-cc-goi-y">
+                      <b>Gợi ý chấm</b>
+                      {c.goiY.split("\n").map((dong, k) =>
+                        /^[A-C]\. /.test(dong) ? (
+                          <p key={k} className="qt-cc-goi-y-tc">
+                            <b>{dong}</b>
+                          </p>
+                        ) : (
+                          <p key={k}>{dong}</p>
+                        ),
+                      )}
+                    </div>
                     <div className="qt-cc-chon" role="radiogroup" aria-label={`Điểm câu ${i + 1}`} hidden={tinh.daCoW2}>
                       {Array.from({ length: c.toiDa + 1 }, (_, d) => String(d)).map((d) => (
                         <button
@@ -460,31 +447,6 @@ export default function ChamPlacement({
                   placeholder="Phát âm, phản xạ, sự tự tin của con…"
                 />
               </label>
-              <details className="qt-cc-noi-tranh">
-                <summary>Đề và tranh thi Speaking (mở để chia sẻ màn hình cho học sinh)</summary>
-                <p className="qt-nho">
-                  Part 1 Interview (0–5): hỏi đủ Q3–Q5 (quá khứ · tương lai + lý do · câu điều kiện) kể cả khi học sinh trả lời
-                  chưa tốt. Tổng Speaking = Part 1 + Part 2 + Part 3, tối đa {TOI_DA.speaking}.
-                </p>
-                {TRANH_NOI.map((p) => (
-                  <div key={p.ten}>
-                    <b>{p.ten}</b>
-                    <p className="qt-nho">{p.huongDan}</p>
-                    <div className="qt-cc-noi-luoi">
-                      {p.tranh.map((t) => (
-                        <figure key={t.anh}>
-                          <a href={t.anh} target="_blank" rel="noreferrer">
-                            <img src={t.anh} alt={t.nhan} loading="lazy" />
-                          </a>
-                          <figcaption>
-                            <b>{t.nhan}</b> — {t.ghiChu}
-                          </figcaption>
-                        </figure>
-                      ))}
-                    </div>
-                  </div>
-                ))}
-              </details>
               <datalist id="qt-cc-lop">
                 {goiY.lop.map((v) => (
                   <option key={v} value={v} />

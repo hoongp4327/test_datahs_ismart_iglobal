@@ -55,12 +55,25 @@ export const DAP_AN: Record<string, DapAnCau> = {
   "W2-1": {
     diem: 7,
     giaoVienCham: true,
-    goiY:
-      "Chấm theo rubric, cộng 3 tiêu chí (không ước lượng tổng rồi chia ngược). " +
-      "A. Nội dung 0–3: 3 = đủ 3 ý, mỗi ý có câu triển khai · 2 = đủ 3 ý nhưng có ý chỉ nhắc qua · 1 = thiếu ý hoặc lạc đề quá nửa · 0 = bỏ trắng/lạc đề/chép đề. " +
-      "B. Bố cục, liên kết 0–2: 2 = có chào và kết thư, ≥3 từ nối khác nhau (có từ chỉ lý do/đối lập) · 1 = câu rời rạc hoặc thiếu mở/kết, chỉ and/then · 0 = không có trình tự. " +
-      "C. Ngôn ngữ 0–2: 2 = ≥2 câu phức, dùng đúng thì đề yêu cầu, lỗi nhỏ · 1 = chủ yếu câu đơn, hiện tại đơn, lỗi làm chậm người đọc · 0 = không hiểu được hoặc quá ngắn. " +
+    // Nguồn: cột "Mô tả" của rubric Viết trong "iGLOBAL Online_Diagnostic_Test_Guidelines TH.docx".
+    // Mỗi dòng một ý; dòng bắt đầu bằng "A. " / "B. " / "C. " là tiêu đề tiêu chí (trang chấm in đậm).
+    goiY: [
+      "Đánh giá độc lập 3 tiêu chí theo mô tả từng mức điểm, không chấm cảm tính hoặc chấm ngược. Tổng = A + B + C, tối đa 7 điểm.",
+      "A. Nội dung & mức độ hoàn thành yêu cầu (0–3)",
+      "3 — Đáp ứng đầy đủ 3 yêu cầu nội dung; mỗi ý được phát triển bằng thông tin bổ sung, giải thích hoặc ví dụ phù hợp.",
+      "2 — Đáp ứng đủ 3 yêu cầu nội dung nhưng ít nhất một ý chưa được phát triển, chỉ dừng ở mức nêu thông tin.",
+      "1 — Chỉ đáp ứng 1–2 yêu cầu nội dung hoặc có phần đáng kể của bài viết lạc đề.",
+      "0 — Không thực hiện yêu cầu đề bài; bài viết lạc đề hoàn toàn hoặc chủ yếu sao chép nội dung đề.",
+      "B. Tổ chức & phát triển ý (0–2)",
+      "2 — Bố cục đầy đủ, phù hợp thể loại; bao gồm cả lời chào đầu thư, câu mở, câu kết và chữ ký cuối thư. Các ý được sắp xếp logic, liên kết mạch lạc bằng các phương tiện nối ý đa dạng.",
+      "1 — Có tổ chức ý cơ bản nhưng bố cục chưa hoàn chỉnh, mang tính liệt kê hơn là một đoạn văn có tính kết nối xuyên suốt; liên kết giữa các câu còn hạn chế hoặc lặp lại nhiều lần.",
+      "0 — Thiếu bố cục và trình tự logic; các ý không được liên kết rõ ràng, gây khó khăn cho việc theo dõi nội dung.",
+      "C. Phạm vi & độ chính xác ngôn ngữ (0–2)",
+      "2 — Sử dụng chính xác đa dạng thì (>1) phù hợp; vận dụng cấu trúc câu đa dạng (ít nhất 2 câu đa mệnh đề), có câu phức và vốn từ vượt mức cơ bản. Lỗi nhỏ không ảnh hưởng đến khả năng hiểu.",
+      "1 — Chủ yếu sử dụng câu đơn và thì hiện tại đơn, mặc dù đề bài yêu cầu sử dụng thêm thì khác. Cấu trúc ngữ pháp và từ vựng cơ bản; còn lỗi ngôn ngữ nhưng nội dung nhìn chung vẫn hiểu được.",
+      "0 — Vốn từ và cấu trúc quá hạn chế hoặc lỗi ngôn ngữ nghiêm trọng, khiến phần lớn nội dung không thể hiểu được.",
       "Tham khảo: 7 ≈ iGLOBAL 3+ · 6 ≈ iGLOBAL 3 · 5 ≈ iGLOBAL 2–3 · 3–4 ≈ iGLOBAL 2 · 1–2 ≈ iGLOBAL 1.",
+    ].join("\n"),
   },
 };
 

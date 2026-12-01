@@ -85,10 +85,42 @@ function xoaKho() {
   }
 }
 
-/** Tự chèn dấu / khi gõ ngày sinh: 05062016 → 05/06/2016. */
-function dinhDangNgay(v: string) {
-  const so = v.replace(/\D/g, "").slice(0, 8);
-  return [so.slice(0, 2), so.slice(2, 4), so.slice(4)].filter(Boolean).join("/");
+const NAM_DAU = 1990;
+const pad2 = (n: number) => String(n).padStart(2, "0");
+/** Số ngày của tháng; chưa chọn năm thì lấy năm nhuận (tháng 2 có 29 ngày), chưa chọn tháng thì 31. */
+const soNgayCua = (t: string, n: string) => (t ? new Date(n ? +n : 2000, +t, 0).getDate() : 31);
+
+/**
+ * Ngày sinh chọn bằng 3 ô Ngày / Tháng / Năm (không gõ tay: ô gõ tự chèn dấu / làm lệch số khi
+ * sửa ở giữa). Giá trị vẫn là chuỗi "dd/mm/yyyy"; chọn chưa đủ thì có phần trống, ngayHopLe báo lỗi.
+ */
+function NgaySinh({ value, onChange }: { value: string; onChange: (v: string) => void }) {
+  const [d = "", t = "", n = ""] = value.split("/");
+  const namNay = new Date().getFullYear();
+  const doi = (dd: string, tt: string, nn: string) =>
+    onChange(`${dd && +dd > soNgayCua(tt, nn) ? "" : dd}/${tt}/${nn}`);
+  return (
+    <div className="plc-ngay">
+      <select aria-label="Ngày" value={d} onChange={(e) => doi(e.target.value, t, n)}>
+        <option value="">Ngày</option>
+        {Array.from({ length: soNgayCua(t, n) }, (_, i) => pad2(i + 1)).map((v) => (
+          <option key={v} value={v}>{v}</option>
+        ))}
+      </select>
+      <select aria-label="Tháng" value={t} onChange={(e) => doi(d, e.target.value, n)}>
+        <option value="">Tháng</option>
+        {Array.from({ length: 12 }, (_, i) => pad2(i + 1)).map((v) => (
+          <option key={v} value={v}>{v}</option>
+        ))}
+      </select>
+      <select aria-label="Năm" value={n} onChange={(e) => doi(d, t, e.target.value)}>
+        <option value="">Năm</option>
+        {Array.from({ length: namNay - NAM_DAU + 1 }, (_, i) => String(namNay - i)).map((v) => (
+          <option key={v} value={v}>{v}</option>
+        ))}
+      </select>
+    </div>
+  );
 }
 
 function ngayHopLe(v: string) {
@@ -351,7 +383,7 @@ function GioiThieu({
   /** Mã đã được server xác nhận và bài đang làm dở → khoá ô, không cho đổi sang mã khác giữa chừng. */
   const khoaMa = tt.batDau !== null && Boolean(tt.maDaXacNhan);
   const loiTen = !tt.hoTen.trim() ? "Vui lòng nhập họ tên." : "";
-  const loiNgay = !ngayHopLe(tt.ngaySinh) ? "Nhập ngày sinh dạng ngày/tháng/năm, ví dụ 05/06/2016." : "";
+  const loiNgay = !ngayHopLe(tt.ngaySinh) ? "Vui lòng chọn đủ ngày, tháng và năm sinh." : "";
   const dangLamDo = tt.batDau !== null;
 
   return (
@@ -417,19 +449,13 @@ function GioiThieu({
             />
             {daThu && loiTen && <small className="plc-err">{loiTen}</small>}
           </label>
-          <label className="plc-field">
+          <div className="plc-field" role="group" aria-label="Ngày sinh">
             <span>
-              Date of birth <i>Ngày sinh (dd/mm/yyyy)</i>
+              Date of birth <i>Ngày sinh (ngày / tháng / năm)</i>
             </span>
-            <input
-              value={tt.ngaySinh}
-              onChange={(e) => onDoi({ ngaySinh: dinhDangNgay(e.target.value) })}
-              placeholder="05/06/2016"
-              inputMode="numeric"
-              maxLength={10}
-            />
+            <NgaySinh value={tt.ngaySinh} onChange={(v) => onDoi({ ngaySinh: v })} />
             {daThu && loiNgay && <small className="plc-err">{loiNgay}</small>}
-          </label>
+          </div>
 
           <h2 className="plc-h2 mt">Cấu trúc bài thi</h2>
           <ul className="plc-format">

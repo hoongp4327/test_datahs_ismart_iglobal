@@ -74,7 +74,7 @@ export const DE_THI = {
       amThanh: "/audio/placement/L1.mp3",
       cauHoi: [
         ["What time does Emma get up on school days?", ["6:00", "6:30", "7:00"]],
-        ["What is Alex's favourite subject?", ["maths", "science", "English"]],
+        ["What is Alex's favourite subject?", ["Maths", "Science", "English"]],
         ["What is Rachel wearing today?", ["a blue jacket", "a green jacket", "a green shirt"]],
       ].map(([de, chon], i) => ({
         id: `L1-${i + 1}`,

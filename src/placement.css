@@ -114,6 +114,14 @@
   border: 1.5px solid var(--p-line); background: #fff;
   transition: border-color 0.15s, box-shadow 0.15s;
 }
+.plc-ngay { display: grid; grid-template-columns: 1fr 1fr 1.3fr; gap: 8px; }
+.plc-ngay select {
+  width: 100%; font: inherit; color: var(--p-ink);
+  padding: 11px 10px; border-radius: 12px;
+  border: 1.5px solid var(--p-line); background: #fff; cursor: pointer;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.plc-ngay select:focus { outline: none; border-color: var(--kn); box-shadow: 0 0 0 4px var(--kn-soft); }
 .plc-field input:focus, .plc-input:focus, .plc-fill input:focus {
   outline: none; border-color: var(--kn); box-shadow: 0 0 0 4px var(--kn-soft);
 }
